@@ -480,6 +480,60 @@ nav a[href="register.html"]:hover,
   color: #FFFFFF !important;
 }
 
+/* Enforce white text on all primary CTA buttons (green buttons) in both themes */
+[data-theme] a.bg-\[\#10B981\],
+[data-theme] button.bg-\[\#10B981\],
+[data-theme] .glow-btn-primary,
+[data-theme="light"] a.bg-\[\#10B981\],
+[data-theme="light"] button.bg-\[\#10B981\],
+[data-theme="light"] .glow-btn-primary,
+a.bg-\[\#10B981\],
+button.bg-\[\#10B981\],
+.glow-btn-primary {
+  color: #FFFFFF !important;
+}
+
+[data-theme] a.bg-\[\#10B981\]:hover,
+[data-theme] button.bg-\[\#10B981\]:hover,
+[data-theme] .glow-btn-primary:hover,
+[data-theme="light"] a.bg-\[\#10B981\]:hover,
+[data-theme="light"] button.bg-\[\#10B981\]:hover,
+[data-theme="light"] .glow-btn-primary:hover,
+a.bg-\[\#10B981\]:hover,
+button.bg-\[\#10B981\]:hover,
+.glow-btn-primary:hover {
+  color: #FFFFFF !important;
+}
+
+/* Center mobile signup button text and override defaults */
+#mobile-menu a.mobile-signup-btn {
+  text-align: center !important;
+  justify-content: center !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+[data-theme] #mobile-menu a.mobile-signup-btn,
+[data-theme="light"] #mobile-menu a.mobile-signup-btn,
+#mobile-menu a.mobile-signup-btn,
+[data-theme] a.mobile-signup-btn,
+[data-theme="light"] a.mobile-signup-btn {
+  background-color: var(--primary) !important;
+  color: #FFFFFF !important;
+  border-color: var(--primary) !important;
+  opacity: 1 !important;
+}
+
+[data-theme] #mobile-menu a.mobile-signup-btn:hover,
+[data-theme="light"] #mobile-menu a.mobile-signup-btn:hover,
+#mobile-menu a.mobile-signup-btn:hover,
+[data-theme] a.mobile-signup-btn:hover,
+[data-theme="light"] a.mobile-signup-btn:hover {
+  background-color: var(--primary) !important;
+  filter: brightness(0.9) !important;
+  color: #FFFFFF !important;
+}
+
 /* ============================================
    Premium Social Icon Button — Dark & Light
    ============================================ */

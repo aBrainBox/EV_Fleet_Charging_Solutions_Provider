@@ -115,7 +115,7 @@
       </button>
     </div>
     <a href="register.html"
-      class="w-full text-center py-3 rounded-xl bg-[#10B981] text-white hover:bg-opacity-95 transition-all">
+      class="w-48 text-center py-2.5 rounded-xl bg-[#10B981] text-white hover:bg-opacity-95 transition-all self-start mobile-signup-btn">
       Sign Up
     </a>
   </div>
@@ -150,22 +150,24 @@
         </div>
       </div>
       <!-- Hero Right Image Frame -->
-      <div class="lg:col-span-6 flex justify-center relative" data-aos="fade-left">
-        <!-- Floating Glass Badge -->
-        <div class="absolute -top-8 -left-8 lg:-left-16 glass-panel p-4 rounded-xl flex items-center gap-3 z-10">
-          <i class="fa-solid fa-circle-check text-emerald-400 text-xl"></i>
-          <div>
-            <p class="text-xs text-[#9CA3AF]">Fleet Efficiency</p>
-            <p class="text-sm font-medium">99.9% Depot Uptime</p>
+      <div class="lg:col-span-6 flex justify-center" data-aos="fade-left">
+        <div class="relative w-full max-w-md">
+          <!-- Floating Glass Badge -->
+          <div class="absolute -top-6 left-4 md:left-8 glass-panel p-3.5 rounded-xl flex items-center gap-3 z-10 whitespace-nowrap">
+            <i class="fa-solid fa-circle-check text-emerald-400 text-xl"></i>
+            <div>
+              <p class="text-[10px] uppercase tracking-wider text-[#9CA3AF] leading-none">Fleet Efficiency</p>
+              <p class="text-xs font-semibold text-white leading-tight mt-1">99.9% Depot Uptime</p>
+            </div>
           </div>
-        </div>
 
-        <!-- Image Card with Glow & Borders -->
-        <div
-          class="relative w-full max-w-md h-[280px] sm:h-[350px] md:h-[400px] lg:h-[450px] rounded-3xl overflow-hidden border border-gray-800 shadow-2xl glass-card-hover">
-          <img src="https://media.istockphoto.com/id/2173877344/photo/electric-delivery-vans-are-parked-in-rows-nearly-by-electric-charging-station-commercial-fleet.jpg?s=612x612&w=0&k=20&c=SzErOJ1gc90ZcrmdGb5HlGzYjq37z-ZzqzjiGmwZUbE="
-            alt="Electric commercial delivery van charging" class="w-full h-full object-cover object-center">
-          <div class="absolute inset-0 bg-gradient-to-t from-[#0B0F19] via-transparent to-transparent"></div>
+          <!-- Image Card with Glow & Borders -->
+          <div
+            class="relative w-full h-[280px] sm:h-[350px] md:h-[400px] lg:h-[450px] rounded-3xl overflow-hidden border border-gray-800 shadow-2xl glass-card-hover">
+            <img src="https://media.istockphoto.com/id/2173877344/photo/electric-delivery-vans-are-parked-in-rows-nearly-by-electric-charging-station-commercial-fleet.jpg?s=612x612&w=0&k=20&c=SzErOJ1gc90ZcrmdGb5HlGzYjq37z-ZzqzjiGmwZUbE="
+              alt="Electric commercial delivery van charging" class="w-full h-full object-cover object-center">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0B0F19] via-transparent to-transparent"></div>
+          </div>
         </div>
       </div>
     </div>
@@ -287,47 +289,158 @@
   <!-- 3. Fleet Transition Roadmap -->
   <section class="py-24 bg-[#0B0F19] relative">
     <div class="container max-w-7xl mx-auto px-4">
-      <div class="text-center space-y-3 mb-16" data-aos="fade-up">
+      <div class="text-center space-y-3 mb-20" data-aos="fade-up">
         <span class="text-xs uppercase tracking-widest text-[#06B6D4] font-heading">Electrification Plan</span>
         <h2 class="text-3xl md:text-4xl font-heading">Fleet Transition Roadmap</h2>
         <p class="text-[#9CA3AF] max-w-xl mx-auto">Our structured framework guarantees a seamless transition from diesel or gasoline to electric fleet operations.</p>
       </div>
 
-      <!-- Timeline Wrapper -->
-      <div class="relative flex flex-col items-center space-y-12">
-        <!-- Node 1 -->
-        <div class="relative w-full flex flex-col items-center text-center max-w-xl mx-auto space-y-3" data-aos="fade-up">
-          <span class="px-3 py-1 rounded-full bg-[#10B981]/20 text-[#10B981] text-xs font-heading">Step 1</span>
-          <h3 class="text-xl font-heading">Feasibility & Audit</h3>
-          <p class="text-sm text-[#D1D5DB]">We assess depot power limits, daily fleet mileage, and utility grids to design a custom charging configuration.</p>
-        </div>
+      <!-- Redesigned Roadmap Grid -->
+      <div class="relative">
+        <div class="grid grid-cols-1 md:grid-cols-6 lg:grid-cols-4 gap-6 relative z-10">
+          <!-- Step 1 Card -->
+          <div class="glass-panel p-6 rounded-2xl relative overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#10B981]/10 group flex flex-col items-center text-center h-full z-10 border border-gray-800 hover:border-[#10B981]/50 col-span-1 md:col-span-2 lg:col-span-1" data-aos="fade-up" data-aos-delay="100">
+            <div class="absolute -inset-px bg-gradient-to-br from-[#06B6D4]/20 to-[#10B981]/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10"></div>
+            <div class="absolute -right-2 -top-2 text-7xl font-bold font-heading text-white/[0.03] group-hover:text-white/[0.08] transition-colors duration-300 select-none">01</div>
+            <div class="w-12 h-12 rounded-xl bg-[#10B981]/10 border border-[#10B981]/30 flex items-center justify-center text-[#10B981] group-hover:bg-[#10B981] group-hover:text-white transition-all duration-300 mb-6 shrink-0 shadow-lg shadow-[#10B981]/5 mx-auto">
+              <i class="fa-solid fa-magnifying-glass-chart text-xl"></i>
+            </div>
+            <div class="space-y-2 flex-grow flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-semibold text-[#10B981] uppercase tracking-wider block mb-1">Step 1</span>
+                <h3 class="text-lg font-bold font-heading text-white group-hover:text-[#06B6D4] transition-colors duration-200 mb-2">Feasibility & Audit</h3>
+                <p class="text-xs text-[#D1D5DB] group-hover:text-gray-300 transition-colors duration-200 leading-relaxed">
+                  We assess depot power limits, daily fleet mileage, and utility grids to design a custom charging configuration.
+                </p>
+              </div>
+            </div>
+          </div>
 
-        <!-- Node 2 -->
-        <div class="relative w-full flex flex-col items-center text-center max-w-xl mx-auto space-y-3" data-aos="fade-up" data-aos-delay="100">
-          <span class="px-3 py-1 rounded-full bg-[#10B981]/20 text-[#10B981] text-xs font-heading">Step 2</span>
-          <h3 class="text-xl font-heading">Infrastructure Design</h3>
-          <p class="text-sm text-[#D1D5DB]">Engineering site schematics, choosing AC vs DC hardware, and submitting building permits to local agencies.</p>
-        </div>
+          <!-- Step 2 Card -->
+          <div class="glass-panel p-6 rounded-2xl relative overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#10B981]/10 group flex flex-col items-center text-center h-full z-10 border border-gray-800 hover:border-[#10B981]/50 col-span-1 md:col-span-2 lg:col-span-1" data-aos="fade-up" data-aos-delay="200">
+            <div class="absolute -inset-px bg-gradient-to-br from-[#06B6D4]/20 to-[#10B981]/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10"></div>
+            <div class="absolute -right-2 -top-2 text-7xl font-bold font-heading text-white/[0.03] group-hover:text-white/[0.08] transition-colors duration-300 select-none">02</div>
+            <div class="w-12 h-12 rounded-xl bg-[#10B981]/10 border border-[#10B981]/30 flex items-center justify-center text-[#10B981] group-hover:bg-[#10B981] group-hover:text-white transition-all duration-300 mb-6 shrink-0 shadow-lg shadow-[#10B981]/5 mx-auto">
+              <i class="fa-solid fa-compass-drafting text-xl"></i>
+            </div>
+            <div class="space-y-2 flex-grow flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-semibold text-[#10B981] uppercase tracking-wider block mb-1">Step 2</span>
+                <h3 class="text-lg font-bold font-heading text-white group-hover:text-[#06B6D4] transition-colors duration-200 mb-2">Infrastructure Design</h3>
+                <p class="text-xs text-[#D1D5DB] group-hover:text-gray-300 transition-colors duration-200 leading-relaxed">
+                  Engineering site schematics, choosing AC vs DC hardware, and submitting building permits to local agencies.
+                </p>
+              </div>
+            </div>
+          </div>
 
-        <!-- Node 3 -->
-        <div class="relative w-full flex flex-col items-center text-center max-w-xl mx-auto space-y-3" data-aos="fade-up" data-aos-delay="200">
-          <span class="px-3 py-1 rounded-full bg-[#10B981]/20 text-[#10B981] text-xs font-heading">Step 3</span>
-          <h3 class="text-xl font-heading">Installation & Connect</h3>
-          <p class="text-sm text-[#D1D5DB]">Deploying chargers, grid transformers, and sub-panels safely with our network of certified electrical contractors.</p>
-        </div>
+          <!-- Step 3 Card -->
+          <div class="glass-panel p-6 rounded-2xl relative overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#10B981]/10 group flex flex-col items-center text-center h-full z-10 border border-gray-800 hover:border-[#10B981]/50 col-span-1 md:col-span-2 lg:col-span-1" data-aos="fade-up" data-aos-delay="300">
+            <div class="absolute -inset-px bg-gradient-to-br from-[#06B6D4]/20 to-[#10B981]/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10"></div>
+            <div class="absolute -right-2 -top-2 text-7xl font-bold font-heading text-white/[0.03] group-hover:text-white/[0.08] transition-colors duration-300 select-none">03</div>
+            <div class="w-12 h-12 rounded-xl bg-[#10B981]/10 border border-[#10B981]/30 flex items-center justify-center text-[#10B981] group-hover:bg-[#10B981] group-hover:text-white transition-all duration-300 mb-6 shrink-0 shadow-lg shadow-[#10B981]/5 mx-auto">
+              <i class="fa-solid fa-charging-station text-xl"></i>
+            </div>
+            <div class="space-y-2 flex-grow flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-semibold text-[#10B981] uppercase tracking-wider block mb-1">Step 3</span>
+                <h3 class="text-lg font-bold font-heading text-white group-hover:text-[#06B6D4] transition-colors duration-200 mb-2">Installation & Connect</h3>
+                <p class="text-xs text-[#D1D5DB] group-hover:text-gray-300 transition-colors duration-200 leading-relaxed">
+                  Deploying chargers, grid transformers, and sub-panels safely with our network of certified electrical contractors.
+                </p>
+              </div>
+            </div>
+          </div>
 
-        <!-- Node 4 -->
-        <div class="relative w-full flex flex-col items-center text-center max-w-xl mx-auto space-y-3" data-aos="fade-up" data-aos-delay="300">
-          <span class="px-3 py-1 rounded-full bg-[#10B981]/20 text-[#10B981] text-xs font-heading">Step 4</span>
-          <h3 class="text-xl font-heading">Software Activation</h3>
-          <p class="text-sm text-[#D1D5DB]">Connecting chargers to the EV Fleet cloud dashboard, configuring dynamic load limits and user access RFID cards.</p>
-        </div>
+          <!-- Step 4 Card -->
+          <div class="glass-panel p-6 rounded-2xl relative overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#10B981]/10 group flex flex-col items-center text-center h-full z-10 border border-gray-800 hover:border-[#10B981]/50 col-span-1 md:col-span-2 lg:col-span-1" data-aos="fade-up" data-aos-delay="400">
+            <div class="absolute -inset-px bg-gradient-to-br from-[#06B6D4]/20 to-[#10B981]/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10"></div>
+            <div class="absolute -right-2 -top-2 text-7xl font-bold font-heading text-white/[0.03] group-hover:text-white/[0.08] transition-colors duration-300 select-none">04</div>
+            <div class="w-12 h-12 rounded-xl bg-[#10B981]/10 border border-[#10B981]/30 flex items-center justify-center text-[#10B981] group-hover:bg-[#10B981] group-hover:text-white transition-all duration-300 mb-6 shrink-0 shadow-lg shadow-[#10B981]/5 mx-auto">
+              <i class="fa-solid fa-laptop-code text-xl"></i>
+            </div>
+            <div class="space-y-2 flex-grow flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-semibold text-[#10B981] uppercase tracking-wider block mb-1">Step 4</span>
+                <h3 class="text-lg font-bold font-heading text-white group-hover:text-[#06B6D4] transition-colors duration-200 mb-2">Software Activation</h3>
+                <p class="text-xs text-[#D1D5DB] group-hover:text-gray-300 transition-colors duration-200 leading-relaxed">
+                  Connecting chargers to the EV Fleet cloud dashboard, configuring dynamic load limits and user access RFID cards.
+                </p>
+              </div>
+            </div>
+          </div>
 
-        <!-- Node 5 -->
-        <div class="relative w-full flex flex-col items-center text-center max-w-xl mx-auto space-y-3" data-aos="fade-up" data-aos-delay="400">
-          <span class="px-3 py-1 rounded-full bg-[#10B981]/20 text-[#10B981] text-xs font-heading">Step 5</span>
-          <h3 class="text-xl font-heading">Optimization & ESG</h3>
-          <p class="text-sm text-[#D1D5DB]">Analyzing session logs to trim peak energy tariffs, exporting carbon credit offsets, and scaling charging terminals.</p>
+          <!-- Step 5 Card -->
+          <div class="glass-panel p-6 rounded-2xl relative overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#10B981]/10 group flex flex-col items-center text-center h-full z-10 border border-gray-800 hover:border-[#10B981]/50 col-span-1 md:col-span-2 lg:col-span-1" data-aos="fade-up" data-aos-delay="500">
+            <div class="absolute -inset-px bg-gradient-to-br from-[#06B6D4]/20 to-[#10B981]/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10"></div>
+            <div class="absolute -right-2 -top-2 text-7xl font-bold font-heading text-white/[0.03] group-hover:text-white/[0.08] transition-colors duration-300 select-none">05</div>
+            <div class="w-12 h-12 rounded-xl bg-[#10B981]/10 border border-[#10B981]/30 flex items-center justify-center text-[#10B981] group-hover:bg-[#10B981] group-hover:text-white transition-all duration-300 mb-6 shrink-0 shadow-lg shadow-[#10B981]/5 mx-auto">
+              <i class="fa-solid fa-network-wired text-xl"></i>
+            </div>
+            <div class="space-y-2 flex-grow flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-semibold text-[#10B981] uppercase tracking-wider block mb-1">Step 5</span>
+                <h3 class="text-lg font-bold font-heading text-white group-hover:text-[#06B6D4] transition-colors duration-200 mb-2">Grid Integration</h3>
+                <p class="text-xs text-[#D1D5DB] group-hover:text-gray-300 transition-colors duration-200 leading-relaxed">
+                  Synchronizing depot charging schedules with utility smart grid signaling to manage substation peak demands.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 6 Card -->
+          <div class="glass-panel p-6 rounded-2xl relative overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#10B981]/10 group flex flex-col items-center text-center h-full z-10 border border-gray-800 hover:border-[#10B981]/50 col-span-1 md:col-span-2 lg:col-span-1" data-aos="fade-up" data-aos-delay="600">
+            <div class="absolute -inset-px bg-gradient-to-br from-[#06B6D4]/20 to-[#10B981]/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10"></div>
+            <div class="absolute -right-2 -top-2 text-7xl font-bold font-heading text-white/[0.03] group-hover:text-white/[0.08] transition-colors duration-300 select-none">06</div>
+            <div class="w-12 h-12 rounded-xl bg-[#10B981]/10 border border-[#10B981]/30 flex items-center justify-center text-[#10B981] group-hover:bg-[#10B981] group-hover:text-white transition-all duration-300 mb-6 shrink-0 shadow-lg shadow-[#10B981]/5 mx-auto">
+              <i class="fa-solid fa-sliders text-xl"></i>
+            </div>
+            <div class="space-y-2 flex-grow flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-semibold text-[#10B981] uppercase tracking-wider block mb-1">Step 6</span>
+                <h3 class="text-lg font-bold font-heading text-white group-hover:text-[#06B6D4] transition-colors duration-200 mb-2">Hardware Optimization</h3>
+                <p class="text-xs text-[#D1D5DB] group-hover:text-gray-300 transition-colors duration-200 leading-relaxed">
+                  Deploying automated cooling systems and dynamic load allocators to maximize charger throughput.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 7 Card - centered on md -->
+          <div class="glass-panel p-6 rounded-2xl relative overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#10B981]/10 group flex flex-col items-center text-center h-full z-10 border border-gray-800 hover:border-[#10B981]/50 col-span-1 md:col-span-2 md:col-start-2 lg:col-span-1 lg:col-start-auto" data-aos="fade-up" data-aos-delay="700">
+            <div class="absolute -inset-px bg-gradient-to-br from-[#06B6D4]/20 to-[#10B981]/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10"></div>
+            <div class="absolute -right-2 -top-2 text-7xl font-bold font-heading text-white/[0.03] group-hover:text-white/[0.08] transition-colors duration-300 select-none">07</div>
+            <div class="w-12 h-12 rounded-xl bg-[#10B981]/10 border border-[#10B981]/30 flex items-center justify-center text-[#10B981] group-hover:bg-[#10B981] group-hover:text-white transition-all duration-300 mb-6 shrink-0 shadow-lg shadow-[#10B981]/5 mx-auto">
+              <i class="fa-solid fa-truck-fast text-xl"></i>
+            </div>
+            <div class="space-y-2 flex-grow flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-semibold text-[#10B981] uppercase tracking-wider block mb-1">Step 7</span>
+                <h3 class="text-lg font-bold font-heading text-white group-hover:text-[#06B6D4] transition-colors duration-200 mb-2">Operations Live</h3>
+                <p class="text-xs text-[#D1D5DB] group-hover:text-gray-300 transition-colors duration-200 leading-relaxed">
+                  Starting live dispatch operations with real-time state-of-charge telemetry synced to the manager dashboard.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 8 Card -->
+          <div class="glass-panel p-6 rounded-2xl relative overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#10B981]/10 group flex flex-col items-center text-center h-full z-10 border border-gray-800 hover:border-[#10B981]/50 col-span-1 md:col-span-2 md:col-start-4 lg:col-span-1 lg:col-start-auto" data-aos="fade-up" data-aos-delay="800">
+            <div class="absolute -inset-px bg-gradient-to-br from-[#06B6D4]/20 to-[#10B981]/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10"></div>
+            <div class="absolute -right-2 -top-2 text-7xl font-bold font-heading text-white/[0.03] group-hover:text-white/[0.08] transition-colors duration-300 select-none">08</div>
+            <div class="w-12 h-12 rounded-xl bg-[#10B981]/10 border border-[#10B981]/30 flex items-center justify-center text-[#10B981] group-hover:bg-[#10B981] group-hover:text-white transition-all duration-300 mb-6 shrink-0 shadow-lg shadow-[#10B981]/5 mx-auto">
+              <i class="fa-solid fa-chart-line text-xl"></i>
+            </div>
+            <div class="space-y-2 flex-grow flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-semibold text-[#10B981] uppercase tracking-wider block mb-1">Step 8</span>
+                <h3 class="text-lg font-bold font-heading text-white group-hover:text-[#06B6D4] transition-colors duration-200 mb-2">Optimization & ESG</h3>
+                <p class="text-xs text-[#D1D5DB] group-hover:text-gray-300 transition-colors duration-200 leading-relaxed">
+                  Analyzing session logs to trim peak energy tariffs, exporting carbon credit offsets, and scaling charging terminals.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -505,29 +618,29 @@
   <!-- 8. Partners (Infinite Logo Marquee) -->
   <section class="py-12 bg-[#111827]/20 border-y border-gray-800 overflow-hidden">
     <div class="w-full flex items-center relative">
-      <div class="animate-marquee gap-16 items-center">
+      <div class="animate-marquee gap-16 items-center flex flex-nowrap whitespace-nowrap">
         <!-- Logo items -->
-        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2"><i
+        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2 whitespace-nowrap shrink-0"><i
             class="fa-solid fa-tower-cell"></i> SIEMENS GRID</span>
-        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2"><i
+        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2 whitespace-nowrap shrink-0"><i
             class="fa-solid fa-charging-station"></i> CHARGEPOINT</span>
-        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2"><i
+        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2 whitespace-nowrap shrink-0"><i
             class="fa-solid fa-car-side"></i> FORD PRO</span>
-        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2"><i
+        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2 whitespace-nowrap shrink-0"><i
             class="fa-solid fa-plug"></i> ABB ENERGY</span>
-        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2"><i
+        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2 whitespace-nowrap shrink-0"><i
             class="fa-solid fa-bolt-lightning"></i> TESLA ENERGY</span>
 
         <!-- Duplicated for loop seamlessness -->
-        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2"><i
+        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2 whitespace-nowrap shrink-0"><i
             class="fa-solid fa-tower-cell"></i> SIEMENS GRID</span>
-        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2"><i
+        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2 whitespace-nowrap shrink-0"><i
             class="fa-solid fa-charging-station"></i> CHARGEPOINT</span>
-        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2"><i
+        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2 whitespace-nowrap shrink-0"><i
             class="fa-solid fa-car-side"></i> FORD PRO</span>
-        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2"><i
+        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2 whitespace-nowrap shrink-0"><i
             class="fa-solid fa-plug"></i> ABB ENERGY</span>
-        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2"><i
+        <span class="text-lg tracking-widest text-[#9CA3AF] uppercase font-heading flex items-center gap-2 whitespace-nowrap shrink-0"><i
             class="fa-solid fa-bolt-lightning"></i> TESLA ENERGY</span>
       </div>
     </div>
@@ -545,7 +658,7 @@
 
         <form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto relative z-10"
           onsubmit="event.preventDefault(); alert('Subscribed to EV Fleet insights!');">
-          <input type="email" placeholder="Your corporate email address" required
+          <input type="email" placeholder="Your email address" required
             class="flex-1 px-5 py-3 rounded-full bg-[#0B0F19]/80 border border-gray-800 text-white placeholder-gray-500 focus:outline-none focus:border-[#06B6D4] transition-all">
           <button type="submit"
             class="px-8 py-3 rounded-full bg-[#10B981] text-white hover:bg-[#10B981]/90 transition-all font-medium whitespace-nowrap">
